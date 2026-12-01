@@ -12,10 +12,7 @@
 - **Methodology:** Agile / Scrum
 
 ## 📌 Featured projects
-- **[playwright-company-automation](https://github.com/MaiWaly/playwright-company-automation):** E2E suite for a logistics management system, using Page Object Model, API-based test data and GitHub Actions CI.
-- **[Api-Trello-Postman](https://github.com/MaiWaly/Api-Trello-Postman):** Postman collections with assertions and chained requests for the Trello API.
-- **[Api--postman](https://github.com/MaiWaly/Api--postman):** API tests for Swagger sample APIs.
-- **[E_Commerce](https://github.com/MaiWaly/E_Commerce):** Selenium (Java) UI tests for login, cart and checkout flows.
+- **Check the pinned repositories for my main projects.
 
 ## 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/mai-amin-768a8017b/) · mai.waly88@gmail.com
