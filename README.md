@@ -12,7 +12,7 @@
 - **Methodology:** Agile / Scrum
 
 ## 📌 Featured projects
-- **Check the pinned repositories for my main projects.
+- **Check the pinned repositories** for my main projects.
 
 ## 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/mai-amin-768a8017b/) · mai.waly88@gmail.com
